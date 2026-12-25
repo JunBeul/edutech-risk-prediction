@@ -1,30 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg id="_레이어_2" data-name="레이어 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<svg id="_레이어_1" data-name="레이어_1" xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 512 512">
+  <!-- Generator: Adobe Illustrator 30.8.2, SVG Export Plug-In . SVG Version: 2.1.4 Build 7)  -->
   <defs>
     <style>
-      .cls-1 {
-        fill: none;
+      .st0 {
+        fill: url(#_무제_그라디언트);
       }
 
-      .cls-2 {
-        fill: #ef4444;
+      .st1 {
+        fill: url(#_무제_그라디언트_2);
       }
 
-      .cls-3 {
-        fill: #f59e0b;
-      }
-
-      .cls-4 {
-        fill: #22c55e;
+      .st2 {
+        fill: url(#_무제_그라디언트_3);
       }
     </style>
+    <radialGradient id="_무제_그라디언트" data-name="무제 그라디언트" cx=".4" cy="511.7" fx=".4" fy="511.7" r=".7" gradientTransform="translate(160 98370) scale(192 -192)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#22c882"/>
+      <stop offset=".7" stop-color="#10b973"/>
+      <stop offset="1" stop-color="#059b5e"/>
+    </radialGradient>
+    <radialGradient id="_무제_그라디언트_2" data-name="무제 그라디언트 2" cx=".4" cy="511.6" fx=".4" fy="511.6" r=".7" gradientTransform="translate(52 98557) scale(192 -192)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ff6863"/>
+      <stop offset=".7" stop-color="#f64f49"/>
+      <stop offset="1" stop-color="#dc3833"/>
+    </radialGradient>
+    <radialGradient id="_무제_그라디언트_3" data-name="무제 그라디언트 3" cx=".5" cy="511.6" fx=".5" fy="511.6" r=".7" gradientTransform="translate(268 98557) scale(192 -192)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffc72c"/>
+      <stop offset=".7" stop-color="#ffb108"/>
+      <stop offset="1" stop-color="#ed9400"/>
+    </radialGradient>
   </defs>
-  <g id="_레이어_1-2" data-name="레이어 1">
-    <g id="simbol">
-      <rect class="cls-1" width="512" height="512"/>
-      <path class="cls-2" d="M247.96,264.23v216.84c-117.9-4.12-212.72-98.94-216.84-216.84h216.84Z"/>
-      <path class="cls-3" d="M263.96,481.07v-216.84s216.84,0,216.84,0c-4.12,117.9-98.94,212.72-216.84,216.84Z"/>
-      <path class="cls-4" d="M480.8,248.23H31.12c4.12-117.9,98.94-212.72,216.84-216.84,2.66-.1,5.32-.16,8-.16s5.34.06,8,.16c117.9,4.12,212.72,98.94,216.84,216.84Z"/>
-    </g>
+  <g id="traffic-light-symbol">
+    <circle class="st0" cx="256" cy="152.8" r="105.4"/>
+    <circle class="st1" cx="137.4" cy="358.2" r="105.4"/>
+    <circle class="st2" cx="374.6" cy="358.2" r="105.4"/>
   </g>
 </svg>
